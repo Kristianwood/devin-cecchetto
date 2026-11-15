@@ -163,8 +163,8 @@
     "tagline": "Singer-songwriter and actress, based between Toronto and Los Angeles.",
     "facts": [
       "Known for The Way Home (Hallmark), Wayward (Netflix) and Ginny & Georgia (Netflix)",
-      "Official music videos — “Super Sonic Girl”, “Ships in the Night”, “So Obvious” — with her own Vevo channel since 2025",
-      "Leading roles in four Lifetime features, incl. Don’t Sell My Baby",
+      "Official music videos — “desert cold” “Tricky” “HEAVEN ON EARTH”  “Super Sonic Girl”, “Ships in the Night”, “So Obvious” — with her own Vevo channel since 2025",
+      "Leading roles in four Lifetime features, Bad influence,Don’t Sell My baby, ect",
       "Trained in opera from age six; degree in musical theatre",
       "A Christmas special EP with guest duets, released December 2025"
     ],
@@ -185,7 +185,7 @@
         "label": "Portrait"
       },
       {
-        "img": "assets/imdb-47.jpg",
+        "img": "assets/u-20261115203120-614.jpg",
         "label": "Editorial"
       },
       {
@@ -203,6 +203,22 @@
       {
         "img": "assets/imdb-48.jpg",
         "label": "Live"
+      },
+      {
+        "img": "assets/u-20261115203313-662.jpg",
+        "label": "Headshot"
+      },
+      {
+        "img": "assets/u-20261115203401-100.jpg",
+        "label": "Headshot"
+      },
+      {
+        "img": "assets/u-20261115203535-655.jpg",
+        "label": "Editorial"
+      },
+      {
+        "img": "assets/u-20261115203658-101.jpg",
+        "label": "Headshot"
       }
     ],
     "resumeUrl": ""
